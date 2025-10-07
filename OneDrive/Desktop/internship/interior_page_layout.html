@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interior Page Layout</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        nav {
+            background-color: #34495e;
+            padding: 15px 0;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav li {
+            margin: 0 25px;
+        }
+        nav a {
+            color: #ecf0f1;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+        }
+        nav a:hover {
+            background-color: #3498db;
+        }
+        .breadcrumb {
+            background-color: #ecf0f1;
+            padding: 10px 0;
+            border-bottom: 1px solid #bdc3c7;
+        }
+        .breadcrumb a {
+            color: #7f8c8d;
+            text-decoration: none;
+        }
+        .breadcrumb a:hover {
+            color: #2c3e50;
+        }
+        main {
+            background-color: white;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .content-wrapper {
+            display: flex;
+            min-height: 600px;
+        }
+        .sidebar {
+            width: 250px;
+            background-color: #f8f9fa;
+            padding: 30px 20px;
+            border-right: 1px solid #e9ecef;
+        }
+        .main-content {
+            flex: 1;
+            padding: 40px;
+        }
+        .sidebar h3 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.2em;
+        }
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+        .sidebar li {
+            margin-bottom: 10px;
+        }
+        .sidebar a {
+            color: #7f8c8d;
+            text-decoration: none;
+            padding: 8px 12px;
+            display: block;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+        }
+        .sidebar a:hover {
+            background-color: #e9ecef;
+            color: #2c3e50;
+        }
+        .page-title {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .content-section {
+            margin-bottom: 40px;
+        }
+        .content-section h2 {
+            color: #34495e;
+            margin-bottom: 15px;
+        }
+        .content-section p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 40px;
+        }
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .footer-links {
+            display: flex;
+            gap: 20px;
+        }
+        .footer-links a {
+            color: #bdc3c7;
+            text-decoration: none;
+        }
+        .footer-links a:hover {
+            color: #3498db;
+        }
+    </style>
+</head>
+<body>
+    <header style="background-image: linear-gradient(135deg, rgba(44, 62, 80, 0.8) 0%, rgba(52, 73, 94, 0.8) 100%), url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80'); background-size: cover; background-position: center;">
+        <div class="container">
+            <h1>California Cities</h1>
+            <p>Explore the major cities of the Golden State</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="layout_1_home_page.html">Home</a></li>
+                <li><a href="california-site/sacramento.html">Sacramento</a></li>
+                <li><a href="california-site/losangeles.html">Los Angeles</a></li>
+                <li><a href="california-site/sandiego.html">San Diego</a></li>
+                <li><a href="california-site/contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="layout_1_home_page.html">Home</a> > <a href="#">Cities</a> > California Cities Overview
+        </div>
+    </div>
+
+    <main>
+        <div class="content-wrapper">
+            <aside class="sidebar">
+                <h3>California Cities</h3>
+                <ul>
+                    <li><a href="california-site/sacramento.html">Sacramento</a></li>
+                    <li><a href="california-site/losangeles.html">Los Angeles</a></li>
+                    <li><a href="california-site/sandiego.html">San Diego</a></li>
+                </ul>
+                
+                <h3>Quick Facts</h3>
+                <ul>
+                    <li><a href="#sacramento-facts">Sacramento Facts</a></li>
+                    <li><a href="#losangeles-facts">Los Angeles Facts</a></li>
+                    <li><a href="#sandiego-facts">San Diego Facts</a></li>
+                </ul>
+            </aside>
+
+            <div class="main-content">
+                <h1 class="page-title">California's Major Cities</h1>
+                
+                <section class="content-section">
+                    <h2 id="sacramento-facts">Sacramento - California's Capital</h2>
+                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="California State Capitol Building" style="width: 100%; height: 300px; object-fit: cover; border-radius: 10px; margin-bottom: 1.5rem;">
+                    <p>Sacramento is the capital city of California and the seat of Sacramento County. Located at the confluence of the Sacramento River and the American River in Northern California's Sacramento Valley, Sacramento's population of 524,943 makes it the sixth-largest city in California and the ninth-largest capital in the United States.</p>
+                    <p>Sacramento is known for its rich history, beautiful tree-lined streets, and as the political center of California. The city is home to the California State Capitol, where the state legislature meets, and numerous government agencies.</p>
+                    
+                    <h3>Sacramento Key Facts:</h3>
+                    <ul>
+                        <li><strong>Population:</strong> ~525,000</li>
+                        <li><strong>Year Incorporated:</strong> 1850</li>
+                        <li><strong>Region:</strong> Northern California</li>
+                        <li><strong>Classification:</strong> Urban</li>
+                        <li><strong>Average Income Level:</strong> Below average compared to state</li>
+                    </ul>
+                    
+                    <h3>Major Attractions:</h3>
+                    <ul>
+                        <li>California State Capitol Museum</li>
+                        <li>Old Sacramento Historic District</li>
+                        <li>Crocker Art Museum</li>
+                        <li>Sacramento Zoo</li>
+                        <li>American River Parkway</li>
+                        <li>Sutter's Fort State Historic Park</li>
+                    </ul>
+                </section>
+
+                <section class="content-section">
+                    <h2 id="losangeles-facts">Los Angeles - The City of Angels</h2>
+                    <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Los Angeles Skyline with Hollywood Sign" style="width: 100%; height: 300px; object-fit: cover; border-radius: 10px; margin-bottom: 1.5rem;">
+                    <p>Los Angeles, often referred to by its initials L.A., is the most populous city in California and the second-most populous city in the United States, after New York City. With a population of approximately 3.8 million people, Los Angeles is the cultural, financial, and commercial center of Southern California.</p>
+                    <p>Los Angeles is known worldwide for its entertainment industry, particularly Hollywood, which has made it the global center of film, television, and music production. The city is also famous for its diverse population, Mediterranean climate, and sprawling metropolitan area.</p>
+                    
+                    <h3>Los Angeles Key Facts:</h3>
+                    <ul>
+                        <li><strong>Population:</strong> ~3.8 million</li>
+                        <li><strong>Year Incorporated:</strong> 1850</li>
+                        <li><strong>Region:</strong> Southern California</li>
+                        <li><strong>Classification:</strong> Urban</li>
+                        <li><strong>Average Income Level:</strong> Above average compared to state</li>
+                    </ul>
+                    
+                    <h3>Major Attractions:</h3>
+                    <ul>
+                        <li>Hollywood Walk of Fame</li>
+                        <li>Universal Studios Hollywood</li>
+                        <li>Griffith Observatory</li>
+                        <li>Santa Monica Pier</li>
+                        <li>Venice Beach</li>
+                        <li>Getty Center</li>
+                        <li>Los Angeles County Museum of Art (LACMA)</li>
+                        <li>Disneyland (nearby in Anaheim)</li>
+                    </ul>
+                </section>
+
+                <section class="content-section">
+                    <h2 id="sandiego-facts">San Diego - America's Finest City</h2>
+                    <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="San Diego Harbor and Coronado Bridge" style="width: 100%; height: 300px; object-fit: cover; border-radius: 10px; margin-bottom: 1.5rem;">
+                    <p>San Diego is a major city in California, United States, located on the coast of the Pacific Ocean in Southern California, approximately 120 miles south of Los Angeles and immediately adjacent to the border with Mexico. With a population of approximately 1.4 million people, San Diego is the eighth-most populous city in the United States and the second-most populous in California.</p>
+                    <p>Known as "America's Finest City," San Diego is famous for its idyllic climate, beautiful beaches, and world-class attractions. The city is home to a major naval base, numerous research institutions, and a thriving biotechnology industry.</p>
+                    
+                    <h3>San Diego Key Facts:</h3>
+                    <ul>
+                        <li><strong>Population:</strong> ~1.4 million</li>
+                        <li><strong>Year Incorporated:</strong> 1850</li>
+                        <li><strong>Region:</strong> Southern California</li>
+                        <li><strong>Classification:</strong> Urban</li>
+                        <li><strong>Average Income Level:</strong> Average compared to state</li>
+                    </ul>
+                    
+                    <h3>Major Attractions:</h3>
+                    <ul>
+                        <li>San Diego Zoo</li>
+                        <li>Balboa Park</li>
+                        <li>SeaWorld San Diego</li>
+                        <li>USS Midway Museum</li>
+                        <li>Coronado Island</li>
+                        <li>La Jolla Cove</li>
+                        <li>Gaslamp Quarter</li>
+                        <li>Torrey Pines State Natural Reserve</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <p>&copy; 2024 California Website Project. All rights reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://www.ca.gov/" target="_blank">Official CA Website</a>
+                    <a href="california-site/contact.html">Contact</a>
+                    <a href="layout_1_home_page.html">Home</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

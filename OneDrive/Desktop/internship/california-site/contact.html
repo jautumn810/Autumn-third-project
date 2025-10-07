@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Title tag in the head -->
+    <title>Contact Us - California Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Linked external stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Link script.js only to contact.html -->
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <!-- Header section -->
+    <header>
+        <h1>Contact Us</h1>
+        <p>Get in Touch with California</p>
+    </header>
+
+    <!-- Navigation bar linking to all pages -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="sacramento.html">Sacramento</a></li>
+            <li><a href="losangeles.html">Los Angeles</a></li>
+            <li><a href="sandiego.html">San Diego</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main content area -->
+    <main id="main-content">
+        <!-- Contact form section -->
+        <section>
+            <h2>Send Us a Message</h2>
+            <p>Have questions about California? We'd love to hear from you! Please fill out the form below and we'll get back to you as soon as possible.</p>
+            
+            <!-- Web form with all required fields -->
+            <form id="contact-form" action="#" method="post">
+                <!-- First Name field -->
+                <div class="form-group">
+                    <label for="first-name">First Name:</label>
+                    <input type="text" id="first-name" name="first-name" required>
+                </div>
+                
+                <!-- Last Name field -->
+                <div class="form-group">
+                    <label for="last-name">Last Name:</label>
+                    <input type="text" id="last-name" name="last-name" required>
+                </div>
+                
+                <!-- Email field -->
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <!-- Confirm Email field -->
+                <div class="form-group">
+                    <label for="confirm-email">Confirm Email:</label>
+                    <input type="email" id="confirm-email" name="confirm-email" required>
+                </div>
+                
+                <!-- User question textarea -->
+                <div class="form-group">
+                    <label for="question">Your Question:</label>
+                    <textarea id="question" name="question" placeholder="Please enter your question or message here..." required></textarea>
+                </div>
+                
+                <!-- Submit button (does not submit to server) -->
+                <div class="form-group">
+                    <button type="submit">Submit</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Contact information section -->
+        <section>
+            <h2>Other Ways to Reach Us</h2>
+            <div class="highlight">Contact Information</div>
+            
+            <ul>
+                <li><strong>Email:</strong> info@california-website.com</li>
+                <li><strong>Phone:</strong> (555) 123-4567</li>
+                <li><strong>Address:</strong> 123 California Street, Sacramento, CA 95814</li>
+                <li><strong>Hours:</strong> Monday - Friday, 9:00 AM - 5:00 PM PST</li>
+            </ul>
+        </section>
+
+        <!-- FAQ section -->
+        <section>
+            <h2>Frequently Asked Questions</h2>
+            <p>Before contacting us, you might find the answer to your question in our FAQ section:</p>
+            
+            <ul>
+                <li><strong>Q: What is the best time to visit California?</strong><br>
+                A: California's climate varies by region, but generally spring and fall offer the most pleasant weather throughout the state.</li>
+                
+                <li><strong>Q: Do I need a car to get around California?</strong><br>
+                A: While public transportation is available in major cities, having a car is recommended for exploring the state's diverse regions.</li>
+                
+                <li><strong>Q: What are the must-see attractions in California?</strong><br>
+                A: Popular attractions include Yosemite National Park, the Golden Gate Bridge, Disneyland, Hollywood, and the Pacific Coast Highway.</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer section -->
+    <footer>
+        <p>&copy; 2024 California Website Project. All rights reserved.</p>
+    </footer>
+</body>
+</html>
